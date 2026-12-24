@@ -1,6 +1,9 @@
 ![Commits par mois](https://img.shields.io/github/commit-activity/m/dekopigold/portfolio)
 ![Total des commits](https://img.shields.io/github/commit-activity/t/dekopigold/portfolio)
 ![Dernier commit](https://img.shields.io/github/last-commit/dekopigold/portfolio)
+
+![Stats GitHub](https://github-readme-stats.vercel.app/api?username=dekopigold&show_icons=true&include_all_commits=true)
+![Streak](https://streak-stats.demolab.com/?user=dekopigold)
 <!--
 **dekopigold/dekopigold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
