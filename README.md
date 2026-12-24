@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+![Start](https://github-readme-stats
 <!--
 **dekopigold/dekopigold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
