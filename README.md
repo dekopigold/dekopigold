@@ -4,6 +4,8 @@
 
 ![Stats GitHub](https://github-readme-stats.vercel.app/api?username=dekopigold&show_icons=true&include_all_commits=true)
 ![Streak](https://streak-stats.demolab.com/?user=dekopigold)
+
+![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=dekopigold&layout=compact)
 <!--
 **dekopigold/dekopigold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
