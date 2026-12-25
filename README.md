@@ -21,6 +21,7 @@ J'édite ces applications avec ma société, DEKOPI GOLD.
 - [WOE CS](https://github.com/dekopigold/cimentstock-telechargement) (anciennement CimentStock) gère les achats, les ventes et le stock des commerces de ciment. Il tourne sous Windows, sans internet. Essai gratuit de 30 jours.
 - [Lotus QS](https://github.com/dekopigold/lotusqs-telechargement) fait le même travail pour les quincailleries, avec les codes-barres et la vente au mètre ou au kilo. Essai gratuit de 30 jours.
 - [ASSIMETO](https://assimeto.pages.dev/) suit les courses et le stock de la maison, et trouve les plats togolais à cuisiner avec ce qu'il reste. L'appli s'installe sur le téléphone et marche hors ligne.
+- [Awouvi](https://awouvi.pierredegboevi.com/) aide à trouver un vêtement dans les boutiques de Lomé, à comparer les prix et les tailles, puis à commander sur WhatsApp. L'appli s'installe aussi sur le téléphone. C'est une version de démonstration : les articles et les boutiques sont des exemples. Le [code](https://github.com/dekopigold/awouvi) est public.
 
 ## Automatisation Excel
 
