@@ -3,7 +3,7 @@
 ![Dernier commit](https://img.shields.io/github/last-commit/dekopigold/portfolio)
 
 <p>
-<img src="https://github-readme-stats.vercel.app/api?username=dekopigold&show_icons=true&include_all_commits=true" alt="Statistiques GitHub" width="34%">
+<img src="https://github-readme-stats.vercel.app/api?username=dekopigold&show_icons=true&include_all_commits=true"  width="34%">
 <img src="https://streak-stats.demolab.com/?user=dekopigold" alt="Série de contributions" width="36%">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dekopigold&layout=compact" alt="Langages les plus utilisés" width="25.8%">
 </p>
