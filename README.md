@@ -1,13 +1,3 @@
-![Commits par mois](https://img.shields.io/github/commit-activity/m/dekopigold/portfolio)
-![Total des commits](https://img.shields.io/github/commit-activity/t/dekopigold/portfolio)
-![Dernier commit](https://img.shields.io/github/last-commit/dekopigold/portfolio)
-
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=dekopigold&show_icons=true&include_all_commits=true"  width="34%">
-<img src="https://streak-stats.demolab.com/?user=dekopigold" alt="Série de contributions" width="36%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dekopigold&layout=compact" alt="Langages les plus utilisés" width="25.8%">
-</p>
-
 # Pierre Kossi DEGBOEVI
 
 Ingénieur informatique à Lomé, au Togo. J'automatise le travail répétitif sur Excel et je développe des logiciels de gestion et des sites web pour les PME.
@@ -21,7 +11,7 @@ J'édite ces applications avec ma société, DEKOPI GOLD.
 - [WOE CS](https://github.com/dekopigold/cimentstock-telechargement) (anciennement CimentStock) gère les achats, les ventes et le stock des commerces de ciment. Il tourne sous Windows, sans internet. Essai gratuit de 30 jours.
 - [Lotus QS](https://github.com/dekopigold/lotusqs-telechargement) fait le même travail pour les quincailleries, avec les codes-barres et la vente au mètre ou au kilo. Essai gratuit de 30 jours.
 - [ASSIMETO](https://assimeto.pages.dev/) suit les courses et le stock de la maison, et trouve les plats togolais à cuisiner avec ce qu'il reste. L'appli s'installe sur le téléphone et marche hors ligne.
-- [Awouvi](https://awouvi.pierredegboevi.com/) aide à trouver un vêtement dans les boutiques de Lomé, à comparer les prix et les tailles, puis à commander sur WhatsApp. L'appli s'installe aussi sur le téléphone. C'est une version de démonstration : les articles et les boutiques sont des exemples. Le [code](https://github.com/dekopigold/awouvi) est public.
+- [Awouvi](https://awouvi.pierredegboevi.com/) aide à trouver un vêtement dans les boutiques de Lomé, à comparer les prix et les tailles, puis à commander sur WhatsApp. L'appli s'installe aussi sur le téléphone. Les premières boutiques arrivent. Le [code](https://github.com/dekopigold/awouvi) est public.
 
 ## Automatisation Excel
 
@@ -43,3 +33,14 @@ C#, .NET, Blazor, VBA, Excel, Power Query, SQL Server, SQLite, JavaScript.
 ## Contact
 
 Une tâche vous prend trop de temps ? [Écrivez-moi sur WhatsApp](https://wa.me/22891512041). Le diagnostic dure 30 minutes et il est gratuit.
+
+## Activité GitHub
+
+![Commits par mois](https://img.shields.io/github/commit-activity/m/dekopigold/portfolio)
+![Total des commits](https://img.shields.io/github/commit-activity/t/dekopigold/portfolio)
+![Dernier commit](https://img.shields.io/github/last-commit/dekopigold/portfolio)
+
+<p>
+<img src="https://streak-stats.demolab.com/?user=dekopigold" alt="Série de contributions" width="36%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dekopigold&layout=compact" alt="Langages les plus utilisés" width="25.8%">
+</p>
